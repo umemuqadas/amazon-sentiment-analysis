@@ -218,7 +218,7 @@ st.markdown(
 
     /* ---------- Nav bar (website style) ---------- */
     div[data-testid="stHorizontalBlock"]:has([data-testid="stRadio"]) {
-        justify-content: space-between !important;
+        justify-content: flex-end !important;
         align-items: center !important;
         gap: 12px !important;
         flex-wrap: wrap !important;
@@ -230,13 +230,6 @@ st.markdown(
         background: #ffffff !important;
         border-bottom: 1px solid #eceaf5 !important;
         border-radius: 24px 24px 0 0 !important;
-    }
-    .nav-brand {
-        font-size: 1.06rem;
-        font-weight: 800;
-        color: #2b2b2b;
-        white-space: nowrap;
-        letter-spacing: -0.2px;
     }
     [data-testid="stRadio"] {
         margin: 0 !important;
@@ -336,9 +329,7 @@ if "recent" not in st.session_state:
     st.session_state.recent = []
 
 # ---------- Nav bar (website style) ----------
-nav_brand, nav_links = st.columns([1, 1])
-with nav_brand:
-    st.markdown('<div class="nav-brand">✨ Amazon Sentiment</div>', unsafe_allow_html=True)
+_, nav_links = st.columns([1, 1])
 with nav_links:
     page = st.radio(
         "Navigation",
@@ -349,7 +340,7 @@ with nav_links:
     )
 
 # ---------- Header ----------
-st.markdown('<div class="header-title">✨ Amazon Sentiment Analysis</div>', unsafe_allow_html=True)
+st.markdown('<div class="header-title">Amazon Sentiment Analysis ✨</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="header-subtitle">Analyze the emotion behind amazon reviews</div>',
     unsafe_allow_html=True,
