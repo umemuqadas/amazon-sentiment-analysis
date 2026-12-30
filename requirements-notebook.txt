@@ -1,0 +1,8 @@
+# Extra packages needed only to run notebooks/week5_nlp.ipynb
+-r requirements.txt
+jupyter>=1.0
+notebook>=7.0
+nbconvert>=7.0
+wordcloud>=1.9
+matplotlib>=3.7
+seaborn>=0.13
